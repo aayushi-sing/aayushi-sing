@@ -7,7 +7,7 @@ I build LLM agent systems and retrieval pipelines, and I care more about whether
 - [Research Memory Agent](https://github.com/aayushi-sing/research_memory_agent) — a persistent RAG system that reasons across previously uploaded documents, with cross-document concept discovery and contradiction detection. [Live demo](https://research-memory-agent.streamlit.app/)
 
 **How I work**
-I treat evaluation and failure-case analysis as part of building the system, not an afterthought — tracking things like malformed model output, latency, and where a pipeline breaks under real inputs, not just whether the happy path works.
+I treat evaluation and failure-case analysis as part of building the system, not an afterthought, tracking things like malformed model output, latency, and where a pipeline breaks under real inputs, not just whether the happy path works.
 
 **Stack**
 `Python` · `CrewAI` · `LangChain` ·`RAG` · `LLM`  `FastAPI` · `ChromaDB` · `ONNX Runtime`
