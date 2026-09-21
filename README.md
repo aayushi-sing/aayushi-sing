@@ -1,17 +1,14 @@
-# Hi, I'm Aayushi 👋
+### AI systems builder — multi-agent pipelines, RAG, and evaluation-driven development.
 
-I'm a Computer Science graduate interested in building software with Python.
+I build LLM agent systems and retrieval pipelines, and I care more about whether they fail gracefully than whether the demo looks good.
 
-I enjoy working on backend applications, APIs, testing, and AI-based projects. 
-Most of my projects are things I built to learn something new or solve a practical problem.
+**Currently building**
+- [ScoutAgent](https://github.com/aayushi-sing/scoutagent) — a six-agent CrewAI pipeline (plan → research → analyze → critique → report) for autonomous startup research, grounded in live web data. [Live demo](https://scout-agent.streamlit.app/)
+- [Research Memory Agent](https://github.com/aayushi-sing/research_memory_agent) — a persistent RAG system that reasons across previously uploaded documents, with cross-document concept discovery and contradiction detection. [Live demo](https://research-memory-agent.streamlit.app/)
 
-### What I work with
+**How I work**
+I treat evaluation and failure-case analysis as part of building the system, not an afterthought — tracking things like malformed model output, latency, and where a pipeline breaks under real inputs, not just whether the happy path works.
 
-- Python, C++, SQL
-- FastAPI, Flask, REST APIs
-- Pytest and API testing
-- MySQL, PostgreSQL, SQLite
-- Git and GitHub
-- RAG, LLMs, NLP
+**Stack**
+`Python` · `CrewAI` · `LangChain` ·`RAG` · `LLM`  `FastAPI` · `ChromaDB` · `ONNX Runtime`
 
-I'm currently looking for opportunities where I can work on real software, learn from experienced engineers, and contribute to production systems.
