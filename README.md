@@ -33,6 +33,4 @@ I work across **Applied AI, Machine Learning, Backend Development, and Generativ
 **Tools:** Git, GitHub, Docker, pytest, GitHub Actions
 
 I enjoy contributing to open-source projects, exploring existing codebases, improving functionality, and working on software quality.
-- **GitHub:** https://github.com/aayushi-sing
 
-I'm always interested in learning, building, and collaborating on meaningful software and AI projects.
