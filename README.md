@@ -1,21 +1,38 @@
-### AI systems builder — multi-agent pipelines, RAG, and evaluation-driven development.
+# Hi, I'm Aayushi Singh 👋
 
-I build LLM agent systems and retrieval pipelines, and I care more about whether they fail gracefully than whether the demo looks good.
+I'm a Computer Science graduate specializing in Artificial Intelligence, interested in building practical AI applications and reliable software systems.
 
-**Currently building**
-- [ScoutAgent](https://github.com/aayushi-sing/scoutagent) — a six-agent CrewAI pipeline (plan → research → analyze → critique → report) for autonomous startup research, grounded in live web data. [Live demo](https://scout-agent.streamlit.app/)
-- [Research Memory Agent](https://github.com/aayushi-sing/research_memory_agent) — a persistent RAG system that reasons across previously uploaded documents, with cross-document concept discovery and contradiction detection. [Live demo](https://research-memory-agent.streamlit.app/)
+I work across **Applied AI, Machine Learning, Backend Development, and Generative AI**, with a focus on turning ideas into working applications through experimentation, engineering, and continuous learning.
 
-**How I work**
-I treat evaluation and failure-case analysis as part of building the system, not an afterthought, tracking things like malformed model output, latency, and where a pipeline breaks under real inputs, not just whether the happy path works.
+## Areas of Interest
 
-**Stack**
-`Python` · `CrewAI` · `LangChain` ·`RAG` · `LLM`  `FastAPI` · `ChromaDB` · `ONNX Runtime`
+- **Artificial Intelligence:** Machine Learning, NLP, Deep Learning, Generative AI
+- **LLM Applications:** RAG, Semantic Search, Embeddings, Multi-Agent Systems
+- **Software Engineering:** Backend Development, REST APIs, Database Systems
+- **Engineering Practices:** Model Evaluation, Testing, Debugging, Deployment
 
+## Featured Projects
 
+| Project | Description | Technologies |
+|---|---|---|
+| [LoanGuard](https://github.com/aayushi-sing/loanguard) | Credit default risk classification using machine learning. | Python, SQL, scikit-learn, FastAPI |
+| [Research Memory Agent](https://github.com/aayushi-sing/research_memory_agent) | Research assistant with multi-document retrieval, persistent memory and knowledge graphs. | Python, RAG, ChromaDB, LangChain |
+| [Task Management API](https://github.com/aayushi-sing/task-manager-api) | Backend API with authentication, role-based access and task management. | FastAPI, MySQL, SQLAlchemy |
+| [ScoutAgent](https://github.com/aayushi-sing/scoutagent) | Multi-agent workflow for automated startup research. | CrewAI, Groq, Tavily, SQLite |
 
+## Tech Stack
 
-- I document trade-offs and limitations in each project's README.
+**Languages:** Python, Java, C++, JavaScript, SQL
 
+**AI/ML:** Scikit-learn, TensorFlow, NLP, LLMs, RAG, Embeddings
 
+**Frameworks & Libraries:** FastAPI, Flask, LangChain, CrewAI, Streamlit
 
+**Databases:** MySQL, SQLite, ChromaDB
+
+**Tools:** Git, GitHub, Docker, pytest, GitHub Actions
+
+I enjoy contributing to open-source projects, exploring existing codebases, improving functionality, and working on software quality.
+- **GitHub:** https://github.com/aayushi-sing
+
+I'm always interested in learning, building, and collaborating on meaningful software and AI projects.
